@@ -1,0 +1,400 @@
+[
+{
+  "description": [
+    "Como usuario del sistema",
+    "Quiero gestionar productos en el inventario",
+    "Para mantener un control actualizado del stock"
+  ],
+  "elements": [
+    {
+      "keyword": "Scenario",
+      "location": "features/inventario.feature:6",
+      "name": "Crear un nuevo producto",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/inventario.feature:7",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/inventario_steps.py:5"
+          },
+          "name": "que el sistema est\u00e1 en funcionamiento",
+          "result": {
+            "duration": 0.006003618240356445,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/inventario.feature:8",
+          "match": {
+            "arguments": [
+              {
+                "name": "nombre",
+                "value": "Laptop"
+              },
+              {
+                "name": "precio",
+                "original": "999.99",
+                "value": 999.99
+              },
+              {
+                "name": "stock",
+                "original": "10",
+                "value": 10
+              }
+            ],
+            "location": "features/steps/inventario_steps.py:23"
+          },
+          "name": "creo un producto con nombre \"Laptop\" precio 999.99 y stock 10",
+          "result": {
+            "duration": 0.015938282012939453,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/inventario.feature:9",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/inventario_steps.py:62"
+          },
+          "name": "el producto es creado exitosamente",
+          "result": {
+            "duration": 0.0,
+            "status": "passed"
+          },
+          "step_type": "then"
+        },
+        {
+          "keyword": "And",
+          "location": "features/inventario.feature:10",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/inventario_steps.py:69"
+          },
+          "name": "puedo ver el producto en la lista de productos",
+          "result": {
+            "duration": 0.003987550735473633,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [],
+      "type": "scenario"
+    },
+    {
+      "keyword": "Scenario",
+      "location": "features/inventario.feature:12",
+      "name": "Actualizar un producto existente",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/inventario.feature:13",
+          "match": {
+            "arguments": [
+              {
+                "name": "nombre",
+                "value": "Laptop"
+              },
+              {
+                "name": "precio",
+                "original": "999.99",
+                "value": 999.99
+              },
+              {
+                "name": "stock",
+                "original": "10",
+                "value": 10
+              }
+            ],
+            "location": "features/steps/inventario_steps.py:10"
+          },
+          "name": "que existe un producto con nombre \"Laptop\" precio 999.99 y stock 10",
+          "result": {
+            "duration": 0.008947610855102539,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/inventario.feature:14",
+          "match": {
+            "arguments": [
+              {
+                "name": "precio",
+                "original": "1299.99",
+                "value": 1299.99
+              },
+              {
+                "name": "stock",
+                "original": "15",
+                "value": 15
+              }
+            ],
+            "location": "features/steps/inventario_steps.py:33"
+          },
+          "name": "actualizo el precio a 1299.99 y el stock a 15",
+          "result": {
+            "duration": 0.01230621337890625,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/inventario.feature:15",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/inventario_steps.py:76"
+          },
+          "name": "el producto se actualiza correctamente",
+          "result": {
+            "duration": 0.0,
+            "status": "passed"
+          },
+          "step_type": "then"
+        },
+        {
+          "keyword": "And",
+          "location": "features/inventario.feature:16",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/inventario_steps.py:84"
+          },
+          "name": "los nuevos valores se reflejan en el producto",
+          "result": {
+            "duration": 0.004291534423828125,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [],
+      "type": "scenario"
+    },
+    {
+      "keyword": "Scenario",
+      "location": "features/inventario.feature:18",
+      "name": "Eliminar un producto",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/inventario.feature:19",
+          "match": {
+            "arguments": [
+              {
+                "name": "nombre",
+                "value": "Laptop"
+              },
+              {
+                "name": "precio",
+                "original": "999.99",
+                "value": 999.99
+              },
+              {
+                "name": "stock",
+                "original": "10",
+                "value": 10
+              }
+            ],
+            "location": "features/steps/inventario_steps.py:10"
+          },
+          "name": "que existe un producto con nombre \"Laptop\" precio 999.99 y stock 10",
+          "result": {
+            "duration": 0.006953716278076172,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/inventario.feature:20",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/inventario_steps.py:41"
+          },
+          "name": "elimino el producto",
+          "result": {
+            "duration": 0.008835554122924805,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/inventario.feature:21",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/inventario_steps.py:92"
+          },
+          "name": "el producto es eliminado exitosamente",
+          "result": {
+            "duration": 0.001028299331665039,
+            "status": "passed"
+          },
+          "step_type": "then"
+        },
+        {
+          "keyword": "And",
+          "location": "features/inventario.feature:22",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/inventario_steps.py:97"
+          },
+          "name": "el producto ya no aparece en la lista",
+          "result": {
+            "duration": 0.002972126007080078,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [],
+      "type": "scenario"
+    },
+    {
+      "keyword": "Scenario",
+      "location": "features/inventario.feature:24",
+      "name": "Validar datos de producto",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/inventario.feature:25",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/inventario_steps.py:5"
+          },
+          "name": "que el sistema est\u00e1 en funcionamiento",
+          "result": {
+            "duration": 0.0010001659393310547,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/inventario.feature:26",
+          "match": {
+            "arguments": [
+              {
+                "name": "precio",
+                "original": "-100",
+                "value": -100
+              }
+            ],
+            "location": "features/steps/inventario_steps.py:45"
+          },
+          "name": "intento crear un producto con precio negativo -100",
+          "result": {
+            "duration": 0.0009937286376953125,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/inventario.feature:27",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/inventario_steps.py:103"
+          },
+          "name": "recibo un error de validaci\u00f3n",
+          "result": {
+            "duration": 0.0,
+            "status": "passed"
+          },
+          "step_type": "then"
+        },
+        {
+          "keyword": "And",
+          "location": "features/inventario.feature:28",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/inventario_steps.py:109"
+          },
+          "name": "el producto no es creado",
+          "result": {
+            "duration": 0.005960702896118164,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [],
+      "type": "scenario"
+    },
+    {
+      "keyword": "Scenario",
+      "location": "features/inventario.feature:30",
+      "name": "Actualizar producto inexistente",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/inventario.feature:31",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/inventario_steps.py:5"
+          },
+          "name": "que el sistema est\u00e1 en funcionamiento",
+          "result": {
+            "duration": 0.0009965896606445312,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/inventario.feature:32",
+          "match": {
+            "arguments": [
+              {
+                "name": "id",
+                "original": "999",
+                "value": 999
+              }
+            ],
+            "location": "features/steps/inventario_steps.py:54"
+          },
+          "name": "intento actualizar un producto con ID 999",
+          "result": {
+            "duration": 0.004143953323364258,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/inventario.feature:33",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/inventario_steps.py:115"
+          },
+          "name": "recibo un error de producto no encontrado",
+          "result": {
+            "duration": 0.0,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [],
+      "type": "scenario"
+    }
+  ],
+  "keyword": "Feature",
+  "location": "features/inventario.feature:1",
+  "name": "Gesti\u00f3n de Inventario",
+  "status": "passed",
+  "tags": []
+}
+]
